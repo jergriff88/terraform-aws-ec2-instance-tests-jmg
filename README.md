@@ -1,5 +1,7 @@
 # terraform-aws-ec2-instance-tests-jmg
 
+# Added some changes to the original document
+
 A Terraform module for creating EC2 instances with integration tests.
 
 ## Usage
